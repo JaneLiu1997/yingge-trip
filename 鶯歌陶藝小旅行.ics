@@ -1,17 +1,14 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Yingge//Trip//ZH-TW
+CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:yingge-20261225@trip.invalid
-DTSTAMP:20261120T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:鶯歌陶藝小旅行
+SUMMARY:青職鶯歌相調行程
 LOCATION:蔗鼎鮮養生火鍋 三峽總店
-DESCRIPTION:各車自行約定出發時間，11:30 A.M. 在蔗鼎鮮養生
- 火鍋 三峽總店集合用餐（約 2 小時），餐後從臺北大學
- 站搭捷運前往新旺集瓷（新北市鶯歌區尖山埔路81號）參
- 加陶藝 DIY（約 2 小時），接著逛鶯歌老街（約 1.5 小時
- ）。結束後搭捷運回臺北大學站，再開車回家。
+DESCRIPTION:11:30 午餐（自費）｜蔗鼎鮮養生火鍋 三峽總店\n各車自行決定是否提早到餐廳旁的臺北大學走走。\n13:30 從餐廳出發搭捷運到陶瓷老街。\n14:30 陶趣天堂 DIY A 方案／咖啡廳下午茶（會所補助擇一）。\n15:30 老街逛街。
 END:VEVENT
 END:VCALENDAR
